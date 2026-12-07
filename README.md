@@ -2,6 +2,7 @@
 <h3 align="center">Senior Business Analyst · Odoo Techno-Functional Consultant · ERP Implementation Specialist</h3>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Odoo%2019-Certified-714B67?style=for-the-badge&logo=odoo&logoColor=white" />
   <img src="https://img.shields.io/badge/Odoo%2017-Certified-714B67?style=for-the-badge&logo=odoo&logoColor=white" />
   <img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-006A4E?style=for-the-badge" />
 </p>
@@ -17,7 +18,7 @@ My work sits between the business and the build: I sit with stakeholders, map ho
 - 🏢 **Currently:** Senior Business Analyst @ Metamorphosis Ltd (since Aug 2026)
 - 📈 **Previously:** Manager, Business Development @ Kendroo Limited (Jan 2024 – Aug 2026)
 - 🧩 **Role:** Odoo Techno-Functional Consultant — business analysis plus hands-on configuration and customization
-- 🎓 **Certified:** Odoo 17 Functional Consultant
+- 🎓 **Certified:** Odoo 19 Functional Consultant · Odoo 17 Functional Consultant
 - 🌱 **Exploring:** Agentic / AI-first ERP, SaaS products, network & security monitoring
 
 ---
